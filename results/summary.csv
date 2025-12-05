@@ -1,0 +1,2 @@
+original_accuracy,original_precision,original_recall,original_f1,reduced_accuracy,reduced_precision,reduced_recall,reduced_f1,selected_features
+0.8688524590163934,0.7941176470588235,0.9642857142857143,0.8709677419354839,0.8032786885245902,0.7352941176470589,0.8928571428571429,0.8064516129032258,"['age', 'sex', 'cp', 'trestbps', 'restecg', 'thalach', 'oldpeak', 'ca', 'thal']"

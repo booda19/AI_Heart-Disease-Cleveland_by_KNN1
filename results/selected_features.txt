@@ -1,0 +1,9 @@
+age
+sex
+cp
+trestbps
+restecg
+thalach
+oldpeak
+ca
+thal
